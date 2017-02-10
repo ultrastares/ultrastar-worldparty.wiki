@@ -11,6 +11,7 @@
     New: Timebar
     New: Logo
     New: Avatars
+    New: Flags
     New: Sing effects
     New: Installer multilanguage
     New: 16:9 screen aspect
