@@ -1,4 +1,4 @@
-##**Ultrastar Deluxe WorldParty 17.XX**
+## **Ultrastar Deluxe WorldParty 17.XX**
 
     New: Themes & skins (emoticons, mouse icon, background, video background, music background, icons..)
     New: Song Menu (chessboard, carousel, slot machine, slide, list, tile)
@@ -24,7 +24,7 @@
 
 *Some other changes belong to usdx team. Please check [this](https://github.com/UltraStar-Deluxe/USDX/commits/master) for more info
 
-##**Ultrastar Deluxe WorldParty 12.07**
+## **Ultrastar Deluxe WorldParty 12.07**
 
     New: Webcam (W key) / TAB -> for change effect
     New: Up to 6 players in one screen
@@ -55,7 +55,7 @@
     Fix: Song without cover on the jukebox
 
 
-##**Ultrastar Deluxe WorldParty 11.10.19**
+## **Ultrastar Deluxe WorldParty 11.10.19**
 
     New SHIFT + UP/DOWN profile screen, change number of players
 
@@ -63,14 +63,14 @@
     Fix: playlist medley design
     Fix: cancel button in song menu
 
-##**Ultrastar Deluxe WorldParty 11.10.12**
+## **Ultrastar Deluxe WorldParty 11.10.12**
 
     New: Song menu (Already with Medley options)
 
     Fix: Automatically change tournament for 2 players
     Fix: Selectslide playlist
 
-##**Ultrastar Deluxe WorldParty 11.10**
+## **Ultrastar Deluxe WorldParty 11.10**
 
     New: Party Mode -> Free Classic, Tournament, Jukebox
     New: Duets
@@ -91,13 +91,13 @@
 
 ## Previous versions:
 
-##**Ultrastar 1.1 Concursos**
+## **Ultrastar 1.1 Concursos**
 
     New: Best & average scores
 
     Fix: Txt issues
 
-##**Ultrastar 1.01a Concursos**
+## **Ultrastar 1.01a Concursos**
 
     New: Online Scores
     New: AntiCheat support
