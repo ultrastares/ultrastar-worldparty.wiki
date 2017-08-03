@@ -14,7 +14,7 @@ Visit Lazarus project, and download their app: http://www.lazarus-ide.org/
 
 # Installing Lazarus
 
-After download the exe, it's just simple as Michael Jackson's song: A B C... 1 2 3 ... DO RE MI... (just kidding)
+After download the exe, the process of installation is simple as Michael Jackson's song: A B C... 1 2 3 ... DO RE MI... (just kidding)
 
 Click on buttons next next next... until finish. It wasn't hard right?
 
