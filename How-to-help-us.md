@@ -13,7 +13,7 @@ Follow the instructions at game/languages
 ## Developers
 As Steve Ballmer would say: Developers, developers, developers, developers... Am I said Developers?
 
-Yes, we need developers, doesn't matter the programming language you know, Ultrastar Deluxe WorldParty is most coded in Pascal, (yes, that shitty language that nobody knows) you already can apply your knowledge of DEVELOPERS!!! applying to the code in simple functions, we don't need a genious here. So, little by little and step by step, we can build a huge project like this.
+Yes, we need developers, doesn't matter the programming language you know, Ultrastar Deluxe WorldParty is most coded in Pascal, (yes, that old and shitty language that nobody knows) you already can apply your knowledge of DEVELOPERS!!! to the code in simple functions, we don't need a genious here. So, little by little and step by step, we can build a huge project like this.
 
 Would be recommendable to follow the instructions of "understanding the code" for your first steps
 
