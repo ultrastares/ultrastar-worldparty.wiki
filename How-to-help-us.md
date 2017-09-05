@@ -1,0 +1,25 @@
+First of all, thank you for interest in our project.
+
+There are many ways that you can contribute for ultrastar keeps alive.
+
+Not everything is code, code, code... and deep learning, let's see some examples.
+
+## Translations
+Internet get introduce in most homes around the world, so that brings the opportunity to have different native speakers.
+If you can handle with English + your native language, you can help us translating the game.
+
+Follow the instructions at game/languages
+
+## Developers
+As Steve Ballmer would say: Developers, developers, developers, developers... Am I said Developers?
+
+Yes, we need developers, doesn't matter the programming language you know, Ultrastar Deluxe WorldParty is most coded in Pascal, (yes, that shitty language that nobody knows) you already can apply your knowledge of DEVELOPERS!!! applying to the code in simple functions, we don't need a genious here. So, little by little and step by step, we can build a huge project like this.
+
+Would be recommendable to follow the instructions of "understanding the code" for your first steps
+
+## Donations
+Although we don't ask for money for developers or any people, we work without retribution, and our project **Ultrastar Deluxe WorldParty will be always for free**, however, we need help to pay our server maintenance monthly, so we appreciate you if you can donate 2€ or whatever you feel that our work values.
+
+You can donate here: [Donations to Ultrastar España](https://ultrastar-es.org/es/ayuda/18/tutorial/4102)
+
+(...In development)
