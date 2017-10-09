@@ -21,6 +21,6 @@ Would be recommendable to follow the instructions of "understanding the code" fo
 
 [![PayPal Donation](https://img.shields.io/badge/donate-paypal-ff69b4.svg)](https://www.paypal.com/cgi-bin/webscr?item_name=Ultrastar+Espa%f1a+&cmd=_donations&currency_code=EUR&business=donaciones%40ultrastar-es.org)
 
-Although we don't ask for money for developers or any people, we work without retribution, and our project **Ultrastar Deluxe WorldParty will be always for free**, however, we need help to pay our server maintenance monthly, so we appreciate you if you can donate 2€ or whatever you feel that our work values.
+Although we don't ask for money for developers or any people, we work without retribution, and our project **Ultrastar Deluxe WorldParty will be always for free**, however, we need help to pay our server maintenance monthly, so we appreciate you if you can donate 5€ or whatever you feel that our work values.
 
 (...In development)
