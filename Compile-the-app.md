@@ -4,7 +4,7 @@ Although, there are severals ways to compile the app, for this example we are go
 
 You must also have installed Free Pascal in your system (https://www.freepascal.org).
 
-After install all things you must copy, depend of your system, the .atom-build.json file to the root project path. Restart Atom and now you can press:
+After install all things you must copy, depend of your system, the .atom-build.json file placed at dist/atom to the root project path. Restart Atom and now you can press:
 - F9 to compile
 - Ctrl+F9 to compile in debug mode
 - F10 to compile and execute the game
