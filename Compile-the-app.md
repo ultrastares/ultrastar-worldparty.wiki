@@ -1,26 +1,14 @@
-No matter if you are a beginner or an expert, it always starts compiling.
+Although, there are severals ways to compile the app, for this example we are going to to use the editor Atom (https://atom.io) for this you will need to install at least this two packages:
+- Pascal language support in Atom (language-pascal https://atom.io/packages/language-pascal) to syntax highlighting.
+- Atom Build package (atom-build https://github.com/noseglid/atom-build) to compile (and optionally execute) the project.
 
-The fact of compiling will let you build the last updates of the game, and if you are an adventure person, you'll start your first steps in this world.
+You must also have installed Free Pascal in your system (https://www.freepascal.org).
 
-# What do you need?
+After install all things you must copy, depend of your system, the .atom-build.json file to the root project path. Restart Atom and now you can press:
+- F9 to compile
+- Ctrl+F9 to compile in debug mode
+- F10 to compile and execute the game
+- Ctrl+F10 to compile in debug mode and execute the game
+- Ctrl+F11 to only execute without compile
 
-A compiler / IDE compatible with this project: Lazarus
-
-Visit Lazarus project, and download their app: http://www.lazarus-ide.org/
-
-*Note: Our project is not compatible yet with 64 bits platforms (but all 64 systems can execute 32 bits), so if you download lazarus 64bits, will get you troubles, so we'll recommend you download 32 version
-
-![](http://i.imgur.com/bZV51BH.png)
-
-# Installing Lazarus
-
-After download the exe, the process of installation is simple as Michael Jackson's song: A B C... 1 2 3 ... DO RE MI... (just kidding)
-
-Click on buttons next next next... until finish. It wasn't hard right?
-
-# Loading and compiling the project
-
-You'll find a file called **Worldparty for windows.lpi** in **SRC** folder
-
-...
-(in development)
+If all works fine the executable will appear in game folder and link.res file will be copied to res folder.
