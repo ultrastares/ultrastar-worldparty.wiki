@@ -8,7 +8,7 @@ Not everything is code, code, code... and deep learning, let's see some examples
 Internet get introduce in most homes around the world, so that brings the opportunity to have different native speakers.
 If you can handle with English + your native language, you can help us translating the game.
 
-Follow the instructions at game/languages
+Follow the instructions at game/languages or join to our [Transifex translation team](https://www.transifex.com/ultrastares/ultrastar-worldparty).
 
 ## Developers
 As Steve Ballmer would say: Developers, developers, developers, developers... Am I said Developers?
