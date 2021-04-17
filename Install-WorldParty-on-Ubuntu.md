@@ -1,6 +1,6 @@
 Did you know, you can try WorldParty on Ubuntu / Debian?
 
-As simple as open Ubuntu software center in your apps, search for **"UltraStar WorldParty"** and press **install**
+As simple as open Ubuntu software center in your apps, search for **"UltraStar WorldParty"** (or **[click here](https://snapcraft.io/ultrastar-worldparty)**) and press **install**
 
 ## Manual install
 
