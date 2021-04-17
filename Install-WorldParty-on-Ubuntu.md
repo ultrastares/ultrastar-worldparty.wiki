@@ -1,5 +1,9 @@
 Did you know, you can try WorldParty on Ubuntu / Debian?
 
+As simple as open Ubuntu software center in your apps, search for **"UltraStar WorldParty"** and press **install**
+
+## Manual install
+
 Open a console and copy / paste these instructions
 
 ``sudo apt-get install git``
